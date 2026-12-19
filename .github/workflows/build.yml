@@ -10,7 +10,7 @@ jobs:
         env:
           ARCH: aarch64_cortex-a53-openwrt-24.10
           FEED_DIR: ${{ github.workspace }}
-          PACKAGES: qmodem luci-app-qmodem-next
+          PACKAGES: qmodem luci-app-qmodem-next luci-app-qmodem-voip
           NO_REFRESH_CHECK: true
       - uses: actions/upload-artifact@v4
         with:

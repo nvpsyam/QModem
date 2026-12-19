@@ -8,7 +8,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: openwrt/gh-action-sdk@main
         env:
-          ARCH: aarch64_cortex-a53-openwrt-24.10
+          ARCH: aarch64_cortex-a53-openwrt-23.05
           FEED_DIR: ${{ github.workspace }}
           PACKAGES: qmodem luci-app-qmodem luci-app-qmodem-sms
           NO_REFRESH_CHECK: true
